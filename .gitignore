@@ -1,2 +1,15 @@
 node_modules/ 
 dist/ 
+
+# Added by Arena auto-fix
+build/
+coverage/
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+.idea/
+*.bak
+__pycache__/
+*.pyc
